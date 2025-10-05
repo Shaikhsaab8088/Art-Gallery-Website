@@ -1,0 +1,188 @@
+/* Resets */
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: rgb(144, 195, 200);
+  margin: 1rem;
+}
+
+.wrapper-container {
+  background-color: #ebeae9;
+}
+
+html {
+  font-family: "Open Sans", sans-serif;
+}
+
+/* Nav start */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  margin-bottom: 5rem;
+}
+
+nav .logo a {
+  text-decoration: none;
+  color: #000;
+}
+
+nav ul {
+  margin-left: 5rem;
+  list-style: none;
+  display: none;
+}
+
+nav ul.active {
+  display: block;
+}
+
+nav .burger {
+  margin-right: 5rem;
+  cursor: pointer;
+}
+
+nav .burger div {
+  width: 30px;
+  height: 4px;
+  background: #000;
+  margin: 4px;
+}
+
+/* Header */
+header {
+  margin: 6rem;
+}
+
+.main-headings {
+  width: 50%;
+  font-size: 3rem;
+  font-weight: 600;
+}
+
+.primary-headings {
+  width: 50%;
+  margin-top: 3rem;
+  font-size: 1.5rem;
+  line-height: 30px;
+}
+
+.bg-grey {
+  background: rgb(96, 95, 95);
+  color: white;
+  padding: 2px 10px;
+  font-weight: bold;
+}
+
+/* Main */
+main {
+  margin: 4rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+main .img {
+  max-width: 40%;
+  width: 100%;
+  margin: 10px;
+}
+
+/* Section Three */
+.section-three {
+  margin-left: 5rem;
+}
+
+.section-three .primary-headings {
+  margin-bottom: 10rem;
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.section-three .item h1 {
+  font-size: 2.5rem;
+  color: #333;
+}
+
+.section-three img {
+  width: 400px;
+  height: 500px;
+  margin: 50px;
+}
+
+/* Footer */
+footer {
+  min-height: 50vh;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  color: white;
+  background: rgb(144, 195, 200);
+}
+
+footer .logo-container p {
+  max-width: 400px;
+  line-height: 25px;
+}
+
+footer .about-company {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+footer .about-company .container {
+  margin-right: 40px;
+  margin-top: 20px;
+}
+
+.about-company .container h1 {
+  margin-bottom: 50px;
+}
+
+.about-company .container p {
+  margin-bottom: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  nav ul {
+    display: none;
+  }
+  nav ul.active {
+    display: block;
+  }
+  nav .burger {
+    display: block;
+  }
+  main .img {
+    max-width: 100%;
+  }
+  .section-three img {
+    width: 100%;
+    height: auto;
+    margin: 20px;
+  }
+  .main-headings {
+    width: 100%;
+    font-size: 2rem;
+  }
+  .primary-headings {
+    width: 100%;
+    font-size: 1.2rem;
+  }
+}
